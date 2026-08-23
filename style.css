@@ -1,0 +1,46 @@
+
+.body{
+    text-align: center;
+}
+
+body {
+	margin: 0 auto;
+    padding: 1em;
+    font-size: larger;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:beige;
+    
+}
+
+body h1 {
+    color:#683614;
+    text-align: center;
+    padding :1em;
+}
+
+
+
+.highlight {
+    text-align: center;
+    border : 5px solid red;
+    width : fit-content;
+    margin: 0 auto;
+    
+}
+
+
+img {
+  display: block;
+  margin: 0 auto;
+  margin-top: 20px;    /* Space above the image */
+  margin-bottom: 20px; /* Space below the image */
+}
+
+ol , ul{
+  display: inline-block;
+  text-align: left; /* Keeps numbers neatly aligned next to the text */
+}
+
+.home{
+    text-align: center;
+}
